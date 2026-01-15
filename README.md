@@ -78,7 +78,7 @@ Delete all files inside `data/` manually if you like to hard-reset the program.
 
 1. Clone the repository
 ```
-https://github.com/nickw07/password-manager-mvc-learning.git
+git clone https://github.com/nickw07/password-manager-mvc-learning.git
 cd password-manager-mvc-learning
 ```
 
